@@ -1,5 +1,7 @@
 # Abstraction
 
+Covers: abstract class vs interface.
+
 ## What it is
 
 

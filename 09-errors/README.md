@@ -1,4 +1,4 @@
-# OCP - Open/Closed
+# Errors
 
 ## What it is
 
@@ -11,5 +11,5 @@
 
 ## Run
 ```
-go run ./09-solid/ocp
+go run ./09-errors
 ```

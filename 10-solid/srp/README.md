@@ -1,4 +1,4 @@
-# Errors
+# SRP - Single Responsibility
 
 ## What it is
 
@@ -11,5 +11,5 @@
 
 ## Run
 ```
-go run ./08-errors
+go run ./10-solid/srp
 ```

@@ -1,4 +1,4 @@
-# LSP - Liskov Substitution
+# DIP - Dependency Inversion
 
 ## What it is
 
@@ -11,5 +11,5 @@
 
 ## Run
 ```
-go run ./09-solid/lsp
+go run ./10-solid/dip
 ```

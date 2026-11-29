@@ -11,5 +11,5 @@
 
 ## Run
 ```
-go run ./09-solid/isp
+go run ./10-solid/isp
 ```

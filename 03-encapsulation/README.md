@@ -1,5 +1,7 @@
 # Encapsulation
 
+Covers: theory sections 3, 5 (see [00-oop-theory](../00-oop-theory/)).
+
 ## What it is
 
 

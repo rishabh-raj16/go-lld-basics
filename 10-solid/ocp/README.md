@@ -1,4 +1,4 @@
-# DIP - Dependency Inversion
+# OCP - Open/Closed
 
 ## What it is
 
@@ -11,5 +11,5 @@
 
 ## Run
 ```
-go run ./09-solid/dip
+go run ./10-solid/ocp
 ```

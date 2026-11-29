@@ -11,5 +11,5 @@
 
 ## Run
 ```
-go run ./07-enums-iota
+go run ./08-enums-iota
 ```

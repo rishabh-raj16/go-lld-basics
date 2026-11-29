@@ -1,4 +1,4 @@
-# SRP - Single Responsibility
+# LSP - Liskov Substitution
 
 ## What it is
 
@@ -11,5 +11,5 @@
 
 ## Run
 ```
-go run ./09-solid/srp
+go run ./10-solid/lsp
 ```

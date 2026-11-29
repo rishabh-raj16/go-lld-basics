@@ -1,5 +1,7 @@
 # Methods & Receivers
 
+Covers: this/self, instance vs static.
+
 ## What it is
 
 

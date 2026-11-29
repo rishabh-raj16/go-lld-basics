@@ -1,5 +1,7 @@
 # Composition & Embedding
 
+Covers: inheritance types, super, diamond problem, and how Go replaces them with embedding.
+
 ## What it is
 
 
