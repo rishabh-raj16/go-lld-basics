@@ -11,5 +11,5 @@ Personal learning project: low-level design (LLD) fundamentals in Go. Not relate
 ## Conventions
 - Go 1.24, standard library only.
 - Keep examples small and runnable: `go run ./<folder>`.
-- Topic `README.md` notes are written by me in my own words. Don't fill them in unless I ask; suggest or review instead.
+- I write all the topic code (`main.go` etc.) and `README.md` notes myself. Claude explains concepts, gives tasks/hints and reviews my code, but doesn't write it unless I explicitly ask.
 - After changes, run `go vet ./... && go build ./...`.
